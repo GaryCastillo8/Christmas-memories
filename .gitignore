@@ -1,0 +1,10 @@
+# Local / OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Local preview screenshots
+preview-*.png
+
+# Python cache
+__pycache__/
