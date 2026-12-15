@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="theme-color" content="#580000">
+  <title>Estudio Fire Space — Recuerdos de Navidad</title>
+  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500;1,600&family=Manrope:wght@400;500;600;700&family=Parisienne&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/base.css">
+  <link rel="stylesheet" href="assets/css/admin.css">
+</head>
+<body class="admin-body">
+  <svg class="sr-only" aria-hidden="true" focusable="false">
+    <defs>
+      <symbol id="sprig" viewBox="0 0 100 100">
+        <path d="M12 84C35 73 55 57 78 26" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"/>
+        <g fill="currentColor">
+          <path d="M18 81C9 84 3 90 0 97c8-2 14-7 19-14Z"/>
+          <path d="M24 77C17 73 9 72 2 74c6 4 13 6 21 6Z"/>
+          <path d="M31 71C24 64 16 60 8 60c5 6 12 9 21 12Z"/>
+          <path d="M38 64C34 55 27 49 19 46c3 8 9 14 17 19Z"/>
+          <path d="M46 56C45 46 40 38 33 33c0 9 4 16 11 23Z"/>
+          <path d="M54 47C56 37 53 28 47 21c-2 9 0 17 5 25Z"/>
+          <path d="M62 38C66 29 65 20 61 12c-4 8-4 16-1 25Z"/>
+          <path d="M70 29C76 21 77 13 75 5c-5 6-7 13-6 22Z"/>
+          <path d="M22 79C30 81 37 86 42 94c-9-2-16-7-21-14Z"/>
+          <path d="M30 71C39 72 47 76 53 83c-9-1-17-5-24-11Z"/>
+          <path d="M39 62C47 63 55 66 62 73c-9 0-17-4-24-10Z"/>
+          <path d="M48 53C56 54 63 56 70 63c-9 0-16-4-23-9Z"/>
+          <path d="M56 44C64 44 71 46 78 52c-8 1-15-2-22-7Z"/>
+          <path d="M65 34C72 35 79 37 86 42c-8 1-15-1-21-6Z"/>
+        </g>
+        <g fill="currentColor" opacity=".55">
+          <path d="M21 80c5 2 8 6 10 11-5-1-9-5-11-10Z"/>
+          <path d="M44 57c5 1 9 4 12 9-5 0-9-3-12-8Z"/>
+          <path d="M62 37c5 1 9 4 12 9-5 0-9-3-12-8Z"/>
+        </g>
+        <g fill="#C6A15B">
+          <circle cx="24" cy="76" r="2.1"/><circle cx="48" cy="53" r="1.8"/><circle cx="68" cy="30" r="1.6"/>
+        </g>
+      </symbol>
+      <symbol id="star4" viewBox="0 0 44 44">
+        <path d="M22 2C23.8 16 28 20.2 42 22C28 23.8 23.8 28 22 42C20.2 28 16 23.8 2 22C16 20.2 20.2 16 22 2Z" fill="currentColor"/>
+      </symbol>
+    </defs>
+  </svg>
+
+  <div class="admin-gate" id="adminGate">
+    <svg class="admin-gate__sprig admin-gate__sprig--left" viewBox="0 0 100 100" aria-hidden="true"><use href="#sprig"/></svg>
+    <svg class="admin-gate__sprig admin-gate__sprig--right" viewBox="0 0 100 100" aria-hidden="true"><use href="#sprig"/></svg>
+    <div class="admin-gate__card">
+      <img class="admin-gate__mark" src="assets/img/logo-mark.svg" alt="Fire Space">
+      <p class="eyebrow eyebrow--center">Estudio Fire Space</p>
+      <h1>La puerta del estudio</h1>
+      <span class="script">para quienes hacen la magia</span>
+      <div id="gateContent"></div>
+      <a class="admin-gate__back" href="index.html">
+        <svg class="icon" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 6l-6 6 6 6"/></svg>
+        Volver a Recuerdos de Navidad
+      </a>
+    </div>
+  </div>
+
+  <div class="admin-app" id="adminApp" hidden>
+    <div class="admin-backdrop" id="adminBackdrop"></div>
+
+    <aside class="admin-sidebar" id="adminSidebar" aria-label="Navegación del estudio">
+      <a class="admin-brand" href="index.html" aria-label="Volver al sitio de Navidad">
+        <img src="assets/img/logo-mark.svg" alt="">
+        <span class="admin-brand__text">
+          <strong>FIRE SPACE</strong>
+          <span>Estudio de Navidad</span>
+        </span>
+      </a>
+
+      <nav class="admin-nav" id="adminNav">
+        <p class="admin-nav__label">El taller</p>
+        <button type="button" data-view="overview" class="is-active">
+          <svg class="icon" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/></svg>
+          Resumen
+        </button>
+        <button type="button" data-view="members">
+          <svg class="icon" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="8" r="3.5"/><path d="M2.8 20c.5-3.6 2.9-5.5 6.2-5.5s5.7 1.9 6.2 5.5"/><path d="M16 4.8a3.5 3.5 0 0 1 0 6.4"/><path d="M17.5 14.7c2.3.4 3.7 2.1 4 4.6"/></svg>
+          Integrantes
+        </button>
+        <button type="button" data-view="tree">
+          <svg class="icon" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2l5 8h-3l4 7H6l4-7H7l5-8Z"/><path d="M12 17v5"/><path d="M9 22h6"/></svg>
+          Árbol de Navidad
+        </button>
+        <button type="button" data-view="letters">
+          <svg class="icon" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg>
+          Cartas
+          <span class="nav-badge" id="lettersNavBadge" hidden></span>
+        </button>
+        <p class="admin-nav__label">Los pequeños detalles</p>
+        <button type="button" data-view="content">
+          <svg class="icon" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20h4l10-10-4-4L4 16v4Z"/><path d="M13.5 5.5l4 4"/></svg>
+          Contenido de la página
+        </button>
+        <button type="button" data-view="access">
+          <svg class="icon" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="10" width="14" height="10" rx="2"/><path d="M8 10V7a4 4 0 0 1 8 0v3"/><path d="M12 14v2"/></svg>
+          Accesos y roles
+        </button>
+        <button type="button" data-view="settings">
+          <svg class="icon" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.7 1.7 0 0 0 .3 1.9l.1.1-2.8 2.8-.1-.1a1.7 1.7 0 0 0-1.9-.3 1.7 1.7 0 0 0-1 1.6v.2h-4V21a1.7 1.7 0 0 0-1-1.6 1.7 1.7 0 0 0-1.9.3l-.1.1L4.2 17l.1-.1a1.7 1.7 0 0 0 .3-1.9A1.7 1.7 0 0 0 3 14H2.8v-4H3a1.7 1.7 0 0 0 1.6-1 1.7 1.7 0 0 0-.3-1.9L4.2 7 7 4.2l.1.1A1.7 1.7 0 0 0 9 4.6a1.7 1.7 0 0 0 1-1.6v-.2h4V3a1.7 1.7 0 0 0 1 1.6 1.7 1.7 0 0 0 1.9-.3l.1-.1L19.8 7l-.1.1a1.7 1.7 0 0 0-.3 1.9 1.7 1.7 0 0 0 1.6 1h.2v4H21a1.7 1.7 0 0 0-1.6 1Z"/></svg>
+          Ajustes
+        </button>
+      </nav>
+
+      <div class="admin-side-footer">
+        <a href="index.html">
+          <svg class="icon" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 4h6v6"/><path d="M20 4l-9 9"/><path d="M19 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1h5"/></svg>
+          Ver el sitio navideño
+        </a>
+        <button type="button" id="adminSignOut">
+          <svg class="icon" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 5H5a2 2 0 0 0-2 2v10a2 2 0 0 0 2 2h5"/><path d="M14 8l4 4-4 4"/><path d="M9 12h9"/></svg>
+          Cerrar sesión
+        </button>
+      </div>
+    </aside>
+
+    <div class="admin-main">
+      <header class="admin-topbar">
+        <button class="icon-btn admin-topbar__toggle" id="adminMenuToggle" type="button" aria-label="Abrir menú del estudio">
+          <svg class="icon" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+        </button>
+        <div class="admin-topbar__title">
+          <h1 id="adminPageTitle">Resumen</h1>
+          <p id="adminPageSubtitle">El pequeño taller detrás de Recuerdos de Navidad</p>
+        </div>
+        <div class="admin-topbar__spacer"></div>
+        <div class="admin-user" id="adminUser"></div>
+      </header>
+
+      <main class="admin-content" id="adminContent"></main>
+    </div>
+  </div>
+
+  <div id="modalRoot"></div>
+  <div id="toastRegion" class="toast-region" aria-live="polite"></div>
+
+  <script>
+    /* Friendly explanation when the page is opened directly from a file. */
+    (function () {
+      if (window.location.protocol !== "file:") return;
+      function showFileNotice() {
+        if (document.querySelector(".file-notice")) return;
+        var bar = document.createElement("div");
+        bar.className = "file-notice";
+        bar.setAttribute("role", "status");
+        bar.innerHTML =
+          '<span><strong>Vista local:</strong> abriste el estudio como archivo y el navegador bloquea las funciones interactivas. Ejecuta <code>OPEN-PREVIEW.cmd</code> en la carpeta del proyecto y abre <code>admin.html?preview=1</code> desde el servidor local.</span>' +
+          '<button type="button" aria-label="Cerrar aviso">×</button>';
+        bar.querySelector("button").addEventListener("click", function () {
+          bar.remove();
+        });
+        document.body.appendChild(bar);
+      }
+      if (document.readyState === "loading") {
+        document.addEventListener("DOMContentLoaded", showFileNotice);
+      } else {
+        showFileNotice();
+      }
+    })();
+  </script>
+  <script type="module" src="assets/js/pages/admin.js"></script>
+</body>
+</html>

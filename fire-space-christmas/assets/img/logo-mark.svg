@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 80 80" role="img" aria-label="Estrella de Fire Space">
+  <circle cx="40" cy="40" r="37" fill="none" stroke="#EDC484" stroke-width="1.4"/>
+  <circle cx="40" cy="40" r="32" fill="#580000"/>
+  <path d="M40 12 C42.5 28 52 37.5 68 40 C52 42.5 42.5 52 40 68 C37.5 52 28 42.5 12 40 C28 37.5 37.5 28 40 12Z" fill="#F3D9B4"/>
+  <path d="M40 23 C41.3 33.5 46.5 38.7 57 40 C46.5 41.3 41.3 46.5 40 57 C38.7 46.5 33.5 41.3 23 40 C33.5 38.7 38.7 33.5 40 23Z" fill="#C9A227"/>
+  <circle cx="40" cy="40" r="3" fill="#870011"/>
+</svg>
